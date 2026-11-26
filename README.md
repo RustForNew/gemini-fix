@@ -118,4 +118,4 @@ gemini-fix warp --panel https://panel.example.com --token ТОКЕН
 
 ## Лицензия
 
-MIT, файл `LICENSE`. Проверка «спросить Gemini без входа» и установка Psiphon взяты из [vps-psiphon](https://github.com/Chara-Freedom/vps-psiphon) (MIT License, Copyright (c) 2026 Chara Freedom).
+MIT, файл `LICENSE`. Проверка «спросить Gemini без входа» и установка Psiphon взяты из [vps-psiphon](https://github.com/Chara-Freedom/vps-psiphon) (MIT License, Copyright (c) 2026 Chara Freedom). Её лицензия — в файле `NOTICE`.
